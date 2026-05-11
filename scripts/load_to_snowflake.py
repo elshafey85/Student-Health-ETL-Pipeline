@@ -3,9 +3,9 @@ from pyspark.sql import SparkSession
 def main():
     # Use lowercase keys for maximum compatibility with the JDBC driver
     sf_options = {
-        "sfurl": "FIUNRJF-DX93785.snowflakecomputing.com",
-        "sfuser": "mostafa",
-        "sfpassword": "hdFf$)DoB6$%93NIB",
+        "sfurl": "*********",
+        "sfuser": "******",
+        "sfpassword": "**********",
         "sfdatabase": "STUDENT_HEALTH_DB",
         "sfschema": "RAW_DATA",
         "sfwarehouse": "COMPUTE_WH",

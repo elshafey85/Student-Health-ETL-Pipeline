@@ -2,9 +2,9 @@ from pyspark.sql import SparkSession
 
 def main():
     sf_options = {
-        "sfURL": "FIUNRJF-DX93785.snowflakecomputing.com",
-        "sfUser": "mostafa",
-        "sfPassword": "hdFf$)DoB6$%93NIB",
+        "sfURL": "***********",
+        "sfUser": "******",
+        "sfPassword": "*********",
         "sfDatabase": "STUDENT_HEALTH_DB",
         "sfSchema": "RAW_DATA",
         "sfWarehouse": "COMPUTE_WH",
