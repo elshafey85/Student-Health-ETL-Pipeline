@@ -1,0 +1,7 @@
+__pycache__/
+logs/
+data/
+*.csv
+*.parquet
+.env
+airflow.db
